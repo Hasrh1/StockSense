@@ -1,0 +1,62 @@
+MAPLE MART CONVENIENCE
+30-Day Sales Report
+Period: Mar 20 – Apr 20, 2026
+________________
+
+
+Item
+    Units Sold
+    Retail Price ($)
+    Revenue ($)
+    Coca-Cola 500ml
+    220
+    2.75
+    605.00
+    Pepsi 500ml
+    140
+    2.50
+    350.00
+    Red Bull 250ml
+    144
+    3.50
+    504.00
+    Lays Classic Chips (40g)
+    45
+    1.75
+    78.75
+    Doritos Nacho (40g)
+    20
+    1.90
+    38.00
+    KitKat Bars
+    60
+    1.50
+    90.00
+    Snickers Bars
+    10
+    1.50
+    15.00
+    Wonder Bread Loaf
+    18
+    3.25
+    58.50
+    Milk 2% 1L
+    28
+    3.50
+    98.00
+    Eggs (Dozen)
+    15
+    3.00
+    45.00
+    Cigarettes - Player’s Pack
+    13
+    14.00
+    182.00
+    Bottled Water (24 pack)
+    2
+    9.99
+    19.98
+________________
+
+
+Total Revenue: $2,084.23 CAD

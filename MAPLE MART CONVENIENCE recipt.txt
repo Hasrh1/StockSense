@@ -1,0 +1,72 @@
+MAPLE MART CONVENIENCE
+123 Bloor Street W
+Toronto, ON M5S 1S4
+Tel: (416) 555-0198
+________________
+
+
+INVOICE / RESTOCK RECEIPT
+Invoice #: MM-48291
+Date: March 20, 2026
+Supplier: Northern Wholesale Distributors
+
+Items Restocked:
+
+Item
+    Qty
+    Unit Price
+    Total
+    Coca-Cola 500ml
+    240
+    $0.77
+    $184.80
+    Pepsi 500ml
+    192
+    $0.75
+    $144.00
+    Red Bull 250ml
+    144
+    $1.50
+    $216.00
+    Lays Classic Chips (40g)
+    50
+    $0.85
+    $42.50
+    Doritos Nacho (40g)
+    40
+    $0.90
+    $36.00
+    KitKat Bars
+    60
+    $0.75
+    $45.00
+    Snickers Bars
+    60
+    $0.80
+    $48.00
+    Wonder Bread Loaf
+    25
+    $2.10
+    $52.50
+    Milk 2% 1L
+    30
+    $2.40
+    $72.00
+    Eggs (Dozen)
+    20
+    $3.20
+    $64.00
+    Cigarettes - Player’s Pack
+    15
+    $9.50
+    $142.50
+    Bottled Water (24 pack)
+    12
+    $5.75
+    $69.00
+________________
+
+
+Subtotal: $1,116.30
+HST (13%): $145.12
+Total: $1,261.42 CAD
